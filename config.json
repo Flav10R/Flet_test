@@ -1,0 +1,12 @@
+{
+    "estilo": {
+        "color_fondo": "#f0f2f5",
+        "color_botones": "blue",
+        "ancho_ventana": 800,
+        "alto_ventana": 600
+    },
+    "comandos": {
+        "buscar_sonda": "buscar_hardware.py",
+        "leer_id": "comunicacion_usb.py"
+    }
+}
